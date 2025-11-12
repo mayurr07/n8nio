@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: n8nio
+    env: docker
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: N8N_BASIC_AUTH_ACTIVE
+        value: "true"
+      - key: N8N_BASIC_AUTH_USER
+        value: "mayur"
+      - key: N8N_BASIC_AUTH_PASSWORD
+        value: "mayurrocks2025"
+      - key: WEBHOOK_TUNNEL_URL
+        value: "https://n8nio.onrender.com"
+      - key: N8N_ENCRYPTION_KEY
+        value: "supersecretmayurkey"
+      - key: GENERIC_TIMEZONE
+        value: "Asia/Kolkata"
+      - key: N8N_PORT
+        value: "5678"
